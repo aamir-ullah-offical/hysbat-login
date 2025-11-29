@@ -164,11 +164,12 @@ const Login = () => {
         >
           {/* Decorative glassmorphism elements */}
           <div 
-            className="absolute top-[-40px] right-[-56px] w-[67px] h-[67px] rounded-sm"
+            className="absolute top-[14px] right-[52px] w-[67px] h-[67px] rounded-sm"
             style={{
               background: 'rgba(255, 255, 255, 0.2)',
               border: '1px solid rgba(255, 255, 255, 0.3)',
               backdropFilter: 'blur(11px)',
+              zIndex: 1,
             }}
           />
           <div 
@@ -180,11 +181,12 @@ const Login = () => {
             }}
           />
           <div 
-            className="absolute bottom-[-22px] left-[-37px] w-[75px] h-[75px] rounded-sm"
+            className="absolute bottom-[320px] left-[40px] w-[75px] h-[75px] rounded-sm"
             style={{
               background: 'rgba(255, 255, 255, 0.2)',
               border: '1px solid rgba(255, 255, 255, 0.3)',
               backdropFilter: 'blur(11px)',
+              zIndex: 1,
             }}
           />
 
